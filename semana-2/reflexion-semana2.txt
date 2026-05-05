@@ -4,5 +4,6 @@ con nuestro equipo, evitando dañar el trabajo de los demas, tambien es
 mas rapido la navegacion dentro de nuestros archivos, con los comandos cd, ls 
 y la tecla tach de autocompletar y otros comandos es mas facil 
 moverse dentro de grandes cantidades de archivos.Trabajando dentro de la
-terminal nos ayuda siendo mas eficientes.
+terminal nos ayuda siendo mas eficientes, tambien entender la lógica de la terminal ayuda a
+comprender mejor cómo interactúan el software y el hardware del computador.
 
